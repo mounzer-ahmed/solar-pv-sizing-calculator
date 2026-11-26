@@ -15,7 +15,7 @@ button{margin-top:1rem;padding:.7rem 1.2rem;font-size:1rem;background:#f59e0b;bo
 <label>Battery voltage (V)</label><input id="v" type="number" value="48">
 <label>Depth of discharge (%)</label><input id="g" type="number" value="80" min="10" max="100">
 <button onclick="calc()">Calculate</button><div id="out"></div>
-</div><footer>Background photo: <a href="https://www.pexels.com/photo/solar-panel-356049/">Solar Panel on Pexels</a>, free to use under the Pexels License. Made by Mounzer Ahmed, Renewable Energy Engineering student, Tanta University.</footer>
+</div><footer>Background photo: <a href="https://www.pexels.com/photo/solar-panel-356049/">Solar Panel on Pexels</a>, free to use under the Pexels License. Built by Mounzer Ahmed, Renewable Energy Engineering student, Tanta University.</footer>
 <script>function calc(){const n=id=>+document.getElementById(id).value;
 const arrayKw=n('e')/(n('s')*(1-n('l')/100));const panels=Math.ceil(arrayKw*1000/n('p'));
 const batKwh=n('e')*n('d')/(n('g')/100);const ah=batKwh*1000/n('v');
